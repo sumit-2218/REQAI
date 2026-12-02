@@ -15,6 +15,7 @@ behavior models, test cases, traceability and exportable documentation. A **loca
 ## 1. Prerequisites (macOS, Apple Silicon)
 
 | Tool | Version | Install |
+
 |---|---|---|
 | Python | 3.11+ | `brew install python@3.11` |
 | Node.js | 20+ | `brew install node` |
