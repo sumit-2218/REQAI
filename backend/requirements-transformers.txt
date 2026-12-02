@@ -1,0 +1,5 @@
+# Optional only when AI_PROVIDER=qwen is selected instead of Ollama.
+torch>=2.3
+transformers>=4.44
+peft>=0.12
+accelerate>=0.33
